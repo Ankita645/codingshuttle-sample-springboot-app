@@ -1,1 +1,0 @@
-# codingshuttle-sample-springboot-app
